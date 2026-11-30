@@ -9,6 +9,8 @@
 </tr>
 </table>
 
+<p><a href="https://eugenetur.tech/"><strong>View my portfolio</strong></a></p>
+
 </div>
 
 ### Hi, I'm Eugene
@@ -20,10 +22,10 @@ I'm continuing to develop my skills in **Excel, SQL and Power BI**.
 ### Projects and practice
 
 - **[Prague rental map](https://github.com/eugenetur/prague-rental-map)** — an interactive map for comparing rental listings in Prague.
-- **[SQL practice](https://github.com/eugenetur/MySQL)** — a guided COVID-19 data exploration project using joins, aggregations and window functions.
-- **[Excel practice](https://github.com/eugenetur/Excel)** — learning projects and exercises.
+- **[SQL practice](https://github.com/eugenetur/data-analytics-projects/tree/main/03-covid-19-mysql-analysis)** — a guided COVID-19 data exploration project using joins, aggregations and window functions.
+- **[Excel practice](https://github.com/eugenetur/data-analytics-projects/tree/main/04-excel-pivots-and-vba-demos)** — learning projects and exercises.
 
 ### Certificates
 
-[View my certificates](https://github.com/eugenetur/Certificates)
+[View my certificates](https://eugenetur.tech/credentials/)
 
