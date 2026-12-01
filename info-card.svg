@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="880" viewBox="0 0 840 880" role="img" aria-labelledby="title desc">
 <title id="title">Eugene Tur — Junior Data Analyst</title>
-<desc id="desc">Junior Data Analyst. Work tools: Excel, PowerPoint and Microsoft 365 Copilot. Developing SQL, Power BI and Tableau skills. Featured project: Prague rental comparison map.</desc>
+<desc id="desc">Junior Data Analyst. Work tools: Excel, PowerPoint, and Microsoft 365 Copilot. Project tools: SQL, Power BI, and Tableau. Featured project: Adidas Sales Dashboard.</desc>
 <style>text{font-family:Consolas,"Liberation Mono","DejaVu Sans Mono",monospace}@media(prefers-reduced-motion:reduce){.reveal{clip-path:none}}</style>
 <defs>
 <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111722"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
@@ -20,13 +20,13 @@
 <text x="42" y="332" fill="#7d8590" font-size="20">$ work_tools</text>
 <text x="42" y="371" fill="#79c0ff" font-size="27">Excel · PowerPoint</text>
 <text x="42" y="409" fill="#79c0ff" font-size="27">Microsoft 365 Copilot</text>
-<text x="42" y="474" fill="#7d8590" font-size="20">$ developing</text>
+<text x="42" y="474" fill="#7d8590" font-size="20">$ project_tools</text>
 <text x="42" y="512" fill="#c9d1d9" font-size="27">SQL · Power BI · Tableau</text>
 <text x="42" y="577" fill="#7d8590" font-size="20">$ featured_project</text>
-<text x="42" y="615" fill="#3fb950" font-size="27">Prague rental comparison map</text>
+<text x="42" y="615" fill="#3fb950" font-size="27">Adidas Sales Dashboard · Excel</text>
 <text x="42" y="680" fill="#7d8590" font-size="20">$ interests</text>
 <text x="42" y="718" fill="#c9d1d9" font-size="27">Data cleaning · SQL analysis</text>
 <text x="42" y="756" fill="#c9d1d9" font-size="27">Data visualisation</text>
 </g>
-<text x="20" y="858" fill="#7d8590" font-size="13">Projects, practice and certificates below ↓</text>
+<text x="20" y="858" fill="#7d8590" font-size="13">Projects &amp; links below ↓</text>
 </svg>
